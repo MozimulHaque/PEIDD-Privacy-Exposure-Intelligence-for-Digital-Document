@@ -88,3 +88,5 @@ The evaluation plan is in [documentation/research_plan.md](./documentation/resea
 - `documentation`: research plan and threat model.
 - `frontend`: React/Vite document-analysis interface.
 - `docker`: backend container setup and PostgreSQL compose configuration.
+# PEIDD-Privacy-Exposure-Intelligence-for-Digital-Document
+
