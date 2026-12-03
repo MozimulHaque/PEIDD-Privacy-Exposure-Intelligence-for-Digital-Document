@@ -1,0 +1,76 @@
+{
+  "validation_macro_f1": {
+    "logreg": 0.9330999066293184,
+    "random_forest": 1.0,
+    "grad_boost": 1.0
+  },
+  "selected": "random_forest",
+  "test_report": {
+    "Low": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "Moderate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "High": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 84.0
+    },
+    "Critical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 676.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 800.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 800.0
+    }
+  },
+  "test_confusion_matrix": [
+    [
+      9,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      31,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      84,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      676
+    ]
+  ],
+  "inference_ms_per_row": 0.01659,
+  "independent_case_accuracy": 0.625,
+  "note": "Synthetic, rule-labelled data. Results reflect rule learning, not real-world performance."
+}

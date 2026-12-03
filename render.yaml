@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: privex-app
+    runtime: docker
+    plan: free
+    dockerfilePath: ./docker/Dockerfile.backend
+    dockerContext: .
+    healthCheckPath: /
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: privex-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+
+databases:
+  - name: privex-db
+    databaseName: privex
+    user: privex
+    plan: 0.1c-256mb
